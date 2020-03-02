@@ -20,5 +20,8 @@ Suggestions/logistics for setup
 •	Draw up some proposed user stories for Pravesh
 
 Tasks for first sprint:
-•	Set up the server for testing
-•	Install a dummy plugin, no functionality yet
+•	Setting up Github, and ensuring that all group members can pull and push onto the repository.
+•	Setting up CircleCI and linking it with our group's Github repository.
+•       Setting up Coveralls and linking it with our group's Github repository.
+•       Setting up Taiga and linking it with our group's Github repository.
+•       Meeting up with Pravesh and get an understanding the project he requires.
