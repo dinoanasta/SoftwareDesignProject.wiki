@@ -1,7 +1,7 @@
 # Lecture Review 
 The group met with Pravesh over Google Meet on the 18th of May 2020. He was pleased with the work we have done up until this point, as we were much further than he had expected we would be. He was particularly impressed with the fact that the graph marking software takes into account the many solutions a student could have for a particular question.
 
-For the next couple of sprints he just wants us to put everything together so that we have complete software that he will be able to use in the second semester in the second year Analysis of Algorithms course.
+For the next couple of sprints he just wants us to put everything together so that we have complete software that he will be able to use in the second semester for the second year Analysis of Algorithms course.
 
 # Sprint Review
 The group discussed the Backlog for the second sprint, and it had completed all tasks that needed to be completed before the end of that sprint. 
