@@ -10,3 +10,8 @@ This activity diagram depicts how a student is able to login to Moodle, choose a
 This class diagram describes the structure of the graph marking software by highlighting all the classes, attributes and relationships within the software.
 
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/class%20diagram%20-%20graph%20marker.jpg)
+
+### Component Diagram - Graph Marker
+This component diagram describes the organization and interaction of the physical components of the graph marking software. The web browser interacts with the Moodle plugin through an interface. Both the Moodle marker and plugin components receive data from the database component.
+![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/component%20diagram%20-%20graph%20marker.jpg)
+
