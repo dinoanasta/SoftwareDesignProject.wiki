@@ -18,3 +18,8 @@ This component diagram describes the organization and interaction of the physica
 ### Deployment Diagram - Graph Marker
 The deployment diagram details the 3 devices used in the graph marking software: web browser, web server, and a marker server.
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/deployment%20diagram%20-%20graph%20marker.jpg)
+
+
+### Sequence Diagram - Lecturer
+This sequence diagram illustrates, sequentially, the interaction between the lecturer, graph marker plug-in and the Moodle/database server. 
+![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/sequence%20diagram%20-%20lecturer.jpg)
