@@ -27,8 +27,11 @@ This sequence diagram illustrates, sequentially, the interaction between the lec
 This sequence diagram illustrates, sequentially, the interaction between the student, graph marker plug-in and the Moodle/database server. 
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/sequence%20diagram%20-%20student.jpg)
 
-
 ### State Diagram - Graph Marker 
 This state diagram describes different states a submission is in while its in a buffer/queue of other submissions, that is 
 a submission can be in one of the three following states: 'unmarked', 'pass' or 'failure'.
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/state%20diagram%20-%20graph%20marker.jpg)
+
+### Use Case Diagram - Graph Marker
+This use case diagram illustrates the many different ways lecturers and students can use the graph marking software.
+![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/use%20case%20diagram%20-%20graph%20marker.jpg)
