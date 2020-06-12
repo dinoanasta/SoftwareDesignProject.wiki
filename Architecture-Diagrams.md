@@ -30,5 +30,5 @@ This sequence diagram illustrates, sequentially, the interaction between the stu
 
 ### State Diagram - Graph Marker 
 This state diagram describes different states a submission is in while its in a buffer/queue of other submissions, that is 
-a submission can be in one of the three following states: 'unmarked', 'pass' or 'fail'.
+a submission can be in one of the three following states: 'unmarked', 'pass' or 'failure'.
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/state%20diagram%20-%20graph%20marker.jpg)
