@@ -19,7 +19,16 @@ This component diagram describes the organization and interaction of the physica
 The deployment diagram details the 3 devices used in the graph marking software: web browser, web server, and a marker server.
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/deployment%20diagram%20-%20graph%20marker.jpg)
 
-
 ### Sequence Diagram - Lecturer
 This sequence diagram illustrates, sequentially, the interaction between the lecturer, graph marker plug-in and the Moodle/database server. 
 ![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/sequence%20diagram%20-%20lecturer.jpg)
+
+### Sequence Diagram - Student
+This sequence diagram illustrates, sequentially, the interaction between the student, graph marker plug-in and the Moodle/database server. 
+![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/sequence%20diagram%20-%20student.jpg)
+
+
+### State Diagram - Graph Marker 
+This state diagram describes different states a submission is in while its in a buffer/queue of other submissions, that is 
+a submission can be in one of the three following states: 'unmarked', 'pass' or 'fail'.
+![](https://github.com/dinoanasta/SoftwareDesignProject/blob/master/thosearethegraphs/state%20diagram%20-%20graph%20marker.jpg)
