@@ -1,4 +1,4 @@
-Meeting Notes 4/22:
+### Meeting Notes 4/22:
 •	Ask if student is submitting code or just building a graph visually
 
 •	Graph class: access to adjacent nodes, weights, colour
@@ -45,7 +45,7 @@ o	function drawEdge()
 o	function updateCoords() – sets new line points based on mouse handler
 
 
-Meeting Notes 5/4:
+### Meeting Notes 5/4:
 
 •	Sprint 3
 
@@ -61,7 +61,7 @@ o	Philani – XML versions of diagrams
 o	Jesse & Dino – connect interface to marker code
 
 
-Meeting Notes 5/25:
+### Meeting Notes 5/25:
 
 •	Week 1 (Goolam, Reece, Jesse) – get entire program together, separate from plugin
 
