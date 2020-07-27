@@ -12,4 +12,7 @@ Need to fix arrows for directed graphs.
 
 Should be able to read question graph from file for test conditions, no internet.
 
+Specify the acceptance criteria for all the markers. Maybe implement that using another interface.
+
+Have a test format and a correctness format. 
 
