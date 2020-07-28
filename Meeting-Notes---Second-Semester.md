@@ -16,3 +16,19 @@ Specify the acceptance criteria for all the markers. Maybe implement that using 
 
 Have a test format and a correctness format. 
 
+## Meeting on Tue, 28 July
+Jesse and Chloe are to work on the creating of graphs.
+
+Implement a download and submit button for the lecturer and student.
+
+Give Pravesh another interface where he can import their graph and he can mark it from there (in Java form).
+
+Bangie will work on reading from a text file and finding a way of passing that to create a Java object from it.
+
+Maybe we could have a button that creates a .pdf file of the question.
+
+Work on the arrows.
+
+Make sure all the Github stuff still works.
+ 
+
