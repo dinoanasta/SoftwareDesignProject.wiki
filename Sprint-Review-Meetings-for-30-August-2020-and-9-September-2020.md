@@ -26,10 +26,10 @@ Remember to add in issues for this sprint (everyone can add in points they feel 
 Dino, Reece and Bangie will work on improving the interface, while everyone else will work on separate things.
 
 ### User Stories for this sprint (To be added on Taiga):
-1.	Added in the documentation part on Github.
-2.	Deployment for Pravesh
-3.	Open ended graph question
-4.	Dragging nodes together to create an edge without having to use the interface 
-5.	Select edge by clicking on it and performing operations on it. 
-6.      Select vertex by clicking on it and performing operations on it. 
+1.Added in the documentation part on Github.
+2.Deployment for Pravesh
+3.Open ended graph question
+4.Dragging nodes together to create an edge without having to use the interface 
+5.Select edge by clicking on it and performing operations on it. 
+6.Select vertex by clicking on it and performing operations on it. 
 
